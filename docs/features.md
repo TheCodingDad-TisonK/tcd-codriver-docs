@@ -62,8 +62,8 @@ It appears on the HUD and as a card on the Dashboard.
 | **Insights** | Reports for this week, this month and all time, charts, an income goal, where the money goes, and your best and worst job |
 | **Profile** | Your level and title, 20 badges with their progress, your clean-job streak, the weekly challenges and your personal bests |
 | **License** | Your key, days left, and the buttons to activate or re-check |
-| **Settings** | Themes, units, HUD size, opacity, position and layout, the hints and cards, night dimming, profiles, fuel price and updates |
-| **About** | Version, controls, where your files are, support and credits |
+| **Settings** | Themes, units, HUD size, opacity, position and layout, the hints and cards, night dimming, profiles, fuel price and updates. The settings file is live: an edit to `settings.ini` takes effect while the game runs, and **Save a copy** / **Load a copy** keep a setup safe or move it to another computer |
+| **About** | Version, controls, where your files are, the support details button, support and credits |
 
 ## Driving coach
 

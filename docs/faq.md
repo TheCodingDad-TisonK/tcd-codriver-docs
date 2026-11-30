@@ -20,7 +20,7 @@ No. The download already contains the open-source hry-core framework the plugin 
 
 ## Which keys does the plugin use?
 
-`Delete` opens and closes the TCD Co-Driver window and gives you the mouse. `F7` shows or hides the HUD. hry-core's own menu is hidden, so to change the keys edit the keybinds file in the hry-core folder under `%LOCALAPPDATA%`.
+`Delete` opens and closes the TCD Co-Driver window and gives you the mouse. `F7` shows or hides the HUD. hry-core's own menu is hidden, so to change either key close the game and edit `Documents\hry_core\keybinds\tcd-codriver.json`.
 
 ## The website shows a "You are about to visit" warning page
 

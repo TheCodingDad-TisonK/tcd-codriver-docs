@@ -2,6 +2,15 @@
 
 > **Where things live:** the public overview and prices are on the [landing page](https://thecodingdad-tisonk.github.io/tcd-codriver/), accounts and keys are on the license site linked there, and these guides are in [this repo](https://github.com/TheCodingDad-TisonK/tcd-codriver-docs).
 
+## 0.8.0 (Nov 2026)
+
+- **The settings file is live**: `settings.ini` can be edited while the game runs and the change takes effect within about a second, and deleting a line puts that setting back to its default. The previous file is kept as `settings.ini.bak`, so a bad edit can be undone
+- **Save a copy and Load a copy** in Settings keep a settings file in your Documents folder, so a setup can be backed up or moved to another computer. Loading a copy never changes whether you share the community board, or the name you chose there
+- **Copy support details** on the About page now copies everything a question needs: the version, the game, the license state and the time left offline, TM Real Walk status, the HUD and theme settings and the exact files in use. It contains no key, no name and no logbook rows
+- **Logbook statistics**: a **By month** table, newest first, with each month's income and average score next to the others
+- **Correct key bind guidance**: this build hides hry-core's own Key binds page, so the About page and the README name the file directly, `Documents\hry_core\keybinds\tcd-codriver.json`
+- The coach, HUD, checklist and logbook behave as they did in 0.7.0
+
 ## 0.7.0 (Nov 2026)
 
 - **Live support chat**: ask a question from any page of the website and get a reply in the owner's inbox on the license server. The visitor needs no account; one email tells the owner when a chat starts

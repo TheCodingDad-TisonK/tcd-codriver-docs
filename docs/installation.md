@@ -46,7 +46,7 @@ Create the `plugins` folder if it is not there. You can install into both games;
 | `Delete` | Opens and closes the TCD Co-Driver window (and gives you the mouse; game keys do not work while it is open) |
 | `F7` | Shows or hides the HUD |
 
-The plugin runs on the open-source hry-core framework, which is included in the download. You do not need to install it separately. Its own menu is hidden; the keys can be changed in the keybinds file in the hry-core folder under `%LOCALAPPDATA%`.
+The plugin runs on the open-source hry-core framework, which is included in the download. You do not need to install it separately. Its own menu is hidden, so to change either key close the game and edit `Documents\hry_core\keybinds\tcd-codriver.json`.
 
 ## Uninstalling
 
