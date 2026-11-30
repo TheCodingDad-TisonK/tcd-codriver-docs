@@ -2,6 +2,14 @@
 
 > **Where things live:** the public overview and prices are on the [landing page](https://thecodingdad-tisonk.github.io/tcd-codriver/), accounts and keys are on the license site linked there, and these guides are in [this repo](https://github.com/TheCodingDad-TisonK/tcd-codriver-docs).
 
+## 0.7.0 (Nov 2026)
+
+- **Live support chat**: ask a question from any page of the website and get a reply in the owner's inbox on the license server. The visitor needs no account; one email tells the owner when a chat starts
+- **Chat safety and privacy**: the chat is locked to the website, rate limited and uses a random token for each conversation. Messages are escaped, chats close after seven idle days and are deleted after 90 days. The privacy notice now describes the chat data, the browser token and how long they are kept
+- **A shorter website**: one short page per topic instead of one long scroll, with a new Workshop mods page
+- **New companion add-on**: Co Driver Add-On: Cab Screen, a compact windshield-mounted live telemetry screen for ETS2, available for 23 trucks and the three Coaches DLC vehicles. It is a separate Workshop mod, not part of the plugin download
+- The plugin window and HUD are unchanged from 0.6.0; this release is the service, website and companion add-on work
+
 ## 0.6.0 (Nov 2026)
 
 - **Every page redesigned**: a header with the key numbers on each page, gauges, charts, icons, switches, sliders and segmented buttons made for this window
