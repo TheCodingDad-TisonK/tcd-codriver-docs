@@ -2,6 +2,13 @@
 
 > **Where things live:** the public overview and prices are on the [landing page](https://thecodingdad-tisonk.github.io/tcd-codriver/), accounts and keys are on the license site linked there, and these guides are in [this repo](https://github.com/TheCodingDad-TisonK/tcd-codriver-docs).
 
+## 0.9.0 (Dec 2026)
+
+- **The tablet**: press F8 to open a full on-screen tablet with a home screen, a clock and nine apps - Navigation, Gauges, Trip, Coach, Logbook, Money, Profile, Notifications and Settings. The mouse works on the tablet while you keep driving with the keyboard, and F8 closes it again
+- **Navigation and Gauges**: Navigation reads like a sat-nav, with your speed and the limit, the distance to go, the ETA, the arrival time and the deadline; Gauges shows the live instruments and Trip the trip computer
+- **An admin app**: the wrench in the corner of the tablet opens a control panel behind a warning. It can add test deliveries, reset the trip, clear the logbook and change the fuel price
+- **Trip sync**: switch it on in Settings to upload a one-line summary of each finished job (the score, grade, distance, fuel and money) to the license server, where it backs up your driving history. It is off until you turn it on, and nothing is sent while it is off
+
 ## 0.8.0 (Nov 2026)
 
 - **The settings file is live**: `settings.ini` can be edited while the game runs and the change takes effect within about a second, and deleting a line puts that setting back to its default. The previous file is kept as `settings.ini.bak`, so a bad edit can be undone
