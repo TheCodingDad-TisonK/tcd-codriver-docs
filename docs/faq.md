@@ -18,6 +18,14 @@ The truck and the coach already have a speedometer and turn signals in the cab. 
 
 No. The download already contains the open-source hry-core framework the plugin runs on. Install the files from the zip and you are done.
 
+## How do I walk around my truck?
+
+Park, put the handbrake on and press F9. Walk around with WASD and the mouse, then press F9 again to get back in. If F9 does nothing, a message at the top of the screen says why: the handbrake is off, walk mode is switched off, or the game has not built its camera yet (load a save and try again). See [walk.md](walk.md).
+
+## Does the walk mode work with TM Real Walk?
+
+They do not run together. When TM Real Walk is installed it does the walking and TCD's walk mode switches itself off, so the two never fight for the camera or the keys. The pre trip checklist still works with both.
+
 ## Which keys does the plugin use?
 
 `Delete` opens and closes the TCD Co-Driver window and gives you the mouse. `F7` shows or hides the HUD. hry-core's own menu is hidden, so to change either key close the game and edit `Documents\hry_core\keybinds\tcd-codriver.json`.

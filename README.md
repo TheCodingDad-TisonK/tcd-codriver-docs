@@ -20,9 +20,10 @@ People start at the landing page and click through to the license site to get a 
 
 - [Installation](docs/installation.md): install the plugin and activate your key
 - [Features](docs/features.md): what the HUD, trip assistant, dashboard, coach, Insights, Profile, Coaches DLC support and logbook show
+- [Walk around your truck](docs/walk.md): F9, the keys, the seatbelt and what to do when it does nothing
 - [Licensing and payments](docs/licensing.md): trial, subscription, PayPal and offline use
 - [FAQ](docs/faq.md): common questions and problems
-- [Changelog](docs/changelog.md): what changed in 0.8.0
+- [Changelog](docs/changelog.md): what changed in 1.1.0
 - [Legal](legal/): terms of service, privacy policy and legal notice
 
 ## Support

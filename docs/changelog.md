@@ -2,6 +2,18 @@
 
 > **Where things live:** the public overview and prices are on the [landing page](https://thecodingdad-tisonk.github.io/tcd-codriver/), accounts and keys are on the license site linked there, and these guides are in [this repo](https://github.com/TheCodingDad-TisonK/tcd-codriver-docs).
 
+## 1.1.0 (Dec 2026)
+
+- **Walk mode that works**: with the handbrake on, press F9 and the seatbelt comes off, the screen fades to black with a loading bar while the world loads around the truck, and you stand beside the driver's door at eye height. You see the whole truck, outside and in, and the world around it. F9 again fades out, puts you back in the cab and fastens the seatbelt
+- **The keys**: WASD walks, the mouse looks, Shift sprints, Ctrl crouches and Space jumps. These keys are hidden from the game while you walk, so they can no longer steer the truck or set the handbrake
+- **The seatbelt**: a message at the top of the screen and a click of the buckle (made in code, no sound files) when it comes off and when it goes on. When F9 does nothing, a message says why: the handbrake is off, walk mode is off, or the game is not ready yet
+- **A new Walk page** in the window: what the walk is doing now, how it works, the keys and two switches, Walk mode and Seatbelt sounds. Both are also in `settings.ini` as `walk=` and `walksound=`
+- **On from the start**: the opt-in file that 1.0.0 needed is gone. Switch the walk off on the Walk page, or with `walk=0`
+- **Fixed**: the game could freeze for minutes at the menu while the plugin looked for the camera. It now looks a little at a time, and only once a truck exists
+- **Fixed**: loading a second save in the same game session could make the plugin write into memory that no longer held the camera. It now checks the camera before every write and finds it again when a save is loaded
+- **Tied to the game version**: the walk is made for ETS2 1.62. On another version it stays off instead of guessing
+- **Not yet**: the passenger seat and the bunk that the 1.0.0 notes mentioned are not available. There is no collision, so you can walk through the truck and the trailer. The game shows its own small "far" camera preview in a corner while you walk
+
 ## 0.9.0 (Dec 2026)
 
 - **The tablet**: press F8 to open a full on-screen tablet with a home screen, a clock and nine apps - Navigation, Gauges, Trip, Coach, Logbook, Money, Profile, Notifications and Settings. The mouse works on the tablet while you keep driving with the keyboard, and F8 closes it again

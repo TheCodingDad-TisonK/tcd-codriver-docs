@@ -61,9 +61,14 @@ It appears on the HUD and as a card on the Dashboard.
 | **Logbook** | Deliveries and coach jobs (search, sort, a full report with the route map and the speed and fuel charts, share trip card), Statistics (totals, weekly income, top cargo and routes, records, coach totals) and Compare |
 | **Insights** | Reports for this week, this month and all time, charts, an income goal, where the money goes, and your best and worst job |
 | **Profile** | Your level and title, 20 badges with their progress, your clean-job streak, the weekly challenges and your personal bests |
+| **Walk** | What the walk is doing now, how it works, the keys, and the switches for Walk mode and Seatbelt sounds |
 | **License** | Your key, days left, and the buttons to activate or re-check |
 | **Settings** | Themes, units, HUD size, opacity, position and layout, the hints and cards, night dimming, profiles, fuel price and updates. The settings file is live: an edit to `settings.ini` takes effect while the game runs, and **Save a copy** / **Load a copy** keep a setup safe or move it to another computer |
 | **About** | Version, controls, where your files are, the support details button, support and credits |
+
+## Walk around your truck (F9)
+
+Park, put the handbrake on and press F9: the seatbelt comes off, the screen fades while the world loads and you stand beside the driver's door. Walk all the way around the truck with WASD and the mouse, then press F9 again to get back in. A message and a click of the buckle mark the seatbelt coming off and going on. The Walk page in the window shows what the walk is doing and has two switches, Walk mode and Seatbelt sounds. See [walk.md](walk.md).
 
 ## Driving coach
 
