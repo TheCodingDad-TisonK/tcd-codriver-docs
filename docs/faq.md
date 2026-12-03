@@ -16,7 +16,7 @@ The truck and the coach already have a speedometer and turn signals in the cab. 
 
 ## Do I need to install another plugin first?
 
-No. The download already contains the open-source hry-core framework the plugin runs on. Install the files from the zip and you are done.
+No. The download already contains the open-source tcd-core framework the plugin runs on. Install the files from the zip and you are done.
 
 ## How do I walk around my truck?
 
@@ -26,9 +26,21 @@ Park, put the handbrake on and press F9. Walk around with WASD and the mouse, th
 
 They do not run together. When TM Real Walk is installed it does the walking and TCD's walk mode switches itself off, so the two never fight for the camera or the keys. The pre trip checklist still works with both.
 
+## What is the tachograph (F8)?
+
+A digital tachograph drawn as a real device. Press F8, click your driver card and it slides into the slot. From then on it keeps your driving, work, availability and rest under the EU driving time rules (4 h 30 then a 45 minute break, 9 hours a day, 56 hours a week and so on) and warns you 15 minutes before each limit. See [tachograph.md](tachograph.md).
+
+## Why does the tachograph beep while I drive?
+
+You are driving without a card in the device. After 5 seconds an alarm sounds and beeps while the truck rolls. It stops the moment the truck stops or the card goes in. It only arms once you have opened the tachograph, and there is a switch for it in the settings.
+
+## Does the tachograph take money from the game or stop the truck?
+
+No. The game does not let a plugin do either. Fines are written on the driver card, a demanded rest shows a red banner and an alarm, and every consequence is its own switch in the settings.
+
 ## Which keys does the plugin use?
 
-`Delete` opens and closes the TCD Co-Driver window and gives you the mouse. `F7` shows or hides the HUD. hry-core's own menu is hidden, so to change either key close the game and edit `Documents\hry_core\keybinds\tcd-codriver.json`.
+`Delete` opens and closes the TCD Co-Driver window and gives you the mouse. `F7` shows or hides the HUD. `F8` shows or hides the tachograph and `F9` gets you out of the truck and back in. tcd-core's own menu is hidden, so to change either key close the game and edit `Documents\tcd_core\keybinds\tcd-codriver.json`.
 
 ## The website shows a "You are about to visit" warning page
 
@@ -48,7 +60,7 @@ No. It does not add trucks, maps or cheats, and does not alter how the game play
 
 ## Does the coach send my driving data anywhere?
 
-No. Scores, settings, routes and the logbook stay on your computer in `%LOCALAPPDATA%\TcdCoDriver`. The license check only sends your key and computer identifier to the license server.
+No, unless you switch something on. Scores, settings, routes and the logbook stay on your computer in `%LOCALAPPDATA%TcdCoDriver`. The license check only sends your key and computer identifier to the license server. Two things in Settings are off until you turn them on: **Trip sync** uploads a one-line summary of each finished job to the license server as a backup, and the **community board** shows your level, badges and a few totals on the website under a name you choose.
 
 ## What does the update notice send?
 
@@ -80,8 +92,8 @@ Press `Delete` again. The overlay gives you the mouse while the window is open; 
 
 ## The plugin says my license cannot reach the server
 
-The server may be briefly unavailable. A working license keeps going offline for up to a week. Check the website later and use the **Re-check** button on the License tab.
+The server may be briefly unavailable. A working license keeps going offline for up to a week, and since 1.2.0 an error page or a rate limit from the server never switches a working license off: only a clear "turned off" or "expired" answer does. Check the website later and use the **Re-check** button on the License tab.
 
 ## Where do I send a bug report?
 
-Use the contact form on the website and include the end of `Documents\hry_core\ets2\hry_core.log` (or `...\ats\hry_core.log`).
+Use the contact form on the website and include the end of `Documents\tcd_core\ets2\tcd_core.log` (or `...\ats\tcd_core.log`).

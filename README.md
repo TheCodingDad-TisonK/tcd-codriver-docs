@@ -21,9 +21,10 @@ People start at the landing page and click through to the license site to get a 
 - [Installation](docs/installation.md): install the plugin and activate your key
 - [Features](docs/features.md): what the HUD, trip assistant, dashboard, coach, Insights, Profile, Coaches DLC support and logbook show
 - [Walk around your truck](docs/walk.md): F9, the keys, the seatbelt and what to do when it does nothing
+- [The tachograph](docs/tachograph.md): F8, the driver card, the EU driving time rules and the printer
 - [Licensing and payments](docs/licensing.md): trial, subscription, PayPal and offline use
 - [FAQ](docs/faq.md): common questions and problems
-- [Changelog](docs/changelog.md): what changed in 1.1.0
+- [Changelog](docs/changelog.md): what changed in 1.2.0
 - [Legal](legal/): terms of service, privacy policy and legal notice
 
 ## Support
@@ -31,9 +32,9 @@ People start at the landing page and click through to the license site to get a 
 Use the contact form on the website. If something does not work, include the end of the game log:
 
 ```
-Documents\hry_core\ets2\hry_core.log
+Documents\tcd_core\ets2\tcd_core.log
 ```
 
-(or `...\ats\hry_core.log` for American Truck Simulator).
+(or `...\ats\tcd_core.log` for American Truck Simulator).
 
 TCD Co-Driver is an independent product. It is not made, endorsed or supported by SCS Software. Euro Truck Simulator 2 and American Truck Simulator are trademarks of SCS Software.

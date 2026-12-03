@@ -61,6 +61,8 @@ It appears on the HUD and as a card on the Dashboard.
 | **Logbook** | Deliveries and coach jobs (search, sort, a full report with the route map and the speed and fuel charts, share trip card), Statistics (totals, weekly income, top cargo and routes, records, coach totals) and Compare |
 | **Insights** | Reports for this week, this month and all time, charts, an income goal, where the money goes, and your best and worst job |
 | **Profile** | Your level and title, 20 badges with their progress, your clean-job streak, the weekly challenges and your personal bests |
+| **Checks** | The pre trip inspection: a readiness score, a grade and ranked tips, with an OK, Defect or Skip choice on every check |
+| **Trucks** | The vehicle you are in: condition, fuel and AdBlue, gauges, warnings with advice, lights and controls, and a card per trailer |
 | **Walk** | What the walk is doing now, how it works, the keys, and the switches for Walk mode and Seatbelt sounds |
 | **License** | Your key, days left, and the buttons to activate or re-check |
 | **Settings** | Themes, units, HUD size, opacity, position and layout, the hints and cards, night dimming, profiles, fuel price and updates. The settings file is live: an edit to `settings.ini` takes effect while the game runs, and **Save a copy** / **Load a copy** keep a setup safe or move it to another computer |
@@ -69,6 +71,10 @@ It appears on the HUD and as a card on the Dashboard.
 ## Walk around your truck (F9)
 
 Park, put the handbrake on and press F9: the seatbelt comes off, the screen fades while the world loads and you stand beside the driver's door. Walk all the way around the truck with WASD and the mouse, then press F9 again to get back in. A message and a click of the buckle mark the seatbelt coming off and going on. The Walk page in the window shows what the walk is doing and has two switches, Walk mode and Seatbelt sounds. See [walk.md](walk.md).
+
+## The tachograph (F8)
+
+A digital tachograph drawn as a real device, with a display, four keys, three activity buttons, an eject button, a driver card slot and a printer. Click the card and it slides into the slot; the device keeps your driving, work, availability and rest under the EU driving time rules and warns before each limit. Print the daily report or your infringements and click the ticket to keep it as a text file. An alarm sounds when you drive without a card. It needs an active license. See [tachograph.md](tachograph.md).
 
 ## Driving coach
 

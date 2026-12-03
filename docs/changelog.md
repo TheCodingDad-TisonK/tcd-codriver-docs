@@ -2,8 +2,41 @@
 
 > **Where things live:** the public overview and prices are on the [landing page](https://thecodingdad-tisonk.github.io/tcd-codriver/), accounts and keys are on the license site linked there, and these guides are in [this repo](https://github.com/TheCodingDad-TisonK/tcd-codriver-docs).
 
+## 1.2.0 (Dec 2026)
+
+- **Fixed**: a customer could be locked out when the license server answered badly (for example an error page while the server tunnel was down, or a rate limit). A working license now keeps working until the server clearly says the key is turned off or expired
+- **Fixed**: the tachograph could report a missed daily or weekly rest, and write a fine, right after you loaded a different save or put in a card from another save. The card now starts clean at the new time and keeps its earlier record
+- **Fixed**: a 3 hour rest counted as the first half of a split daily rest for ever. It now counts for 24 hours. An old alert no longer stays on the device after an earlier save is loaded, and the daily printout leaves out records from the future
+- **Fixed**: without an active license, F8 no longer frees the mouse for a device that is not drawn, and the tachograph alarms no longer sound. F6 does nothing without a license
+- **Fixed**: the no-card alarm no longer counts a game pause, so it does not start the moment you resume
+- **Fixed**: with trip sync on, a job finished while the previous upload was still running was never uploaded. Every finished job is now queued and sent
+- **Fixed**: a possible crash while the game was still creating its telemetry
+- **Faster**: the Logbook list only draws the deliveries on screen. A logbook with thousands of deliveries no longer slows the game while the tab is open
+- **Fixed**: dragging a slider in Settings no longer writes the settings file on every frame. It is saved when you let go
+- **Safer files**: the settings file, the logbook, the license file and the tachograph card are written through a temporary file, so a full disk cannot leave a cut-off copy. `settings.ini.bak` is now the file as it was when the game started, so it can undo a bad edit or a bad session
+- **Better settings file**: `settings.ini` accepts `true`, `yes` and `on` as well as `1`, spaces around the `=` and any letter case. Deleting the community or trip sync line no longer switches those choices off by itself
+- **Fixed**: walking around the parked truck is no longer counted as wasted idling in the coach score
+- **Fixed**: coach tips use mph and mpg when you use imperial units. The weekly challenges skip the coach challenge when you have no coach jobs
+- **Fixed**: a rare mismatch in the HUD window when the game hid it, and the Home page showing old notes under "What is new"
+- **Fixed**: a walk that is under way now ends by itself when you go back to the main menu or load another save. The mouse and the walking keys go back to the game, and the game's own camera update is switched on again. If the free camera cannot be taken, the camera is given back at once instead of staying stuck
+- **Fixed**: the imperial setting is followed on the Profile page (miles, mpg, best per mile) and in the trip assistant's fuel line
+- **Fixed**: the pre trip checks no longer lose an air pressure or fuel warning to a good reading in the same moment
+- **Fixed**: city names with accents are never cut in half when they are shortened to fit, a number that rounds to zero is shown as 0 instead of -0, and the walk checklist panel and its selected row get their rounded border back
+- **Smaller**: the "What is new" card on Home reads the changelog, so a release is written once, and the tcd-core plugin page takes its newest entries from the same list
+- **Smaller**: the license key is cleared from the box once it is accepted, the list of saved setups is not read from disk on every frame, the raw tuning file stops at 4 MB, and the Walk page says F9 gets you back in the truck from anywhere
+
+Server side (not in the download): trip uploads are de-duplicated and one key keeps its newest 20,000 trips, and a support chat that the owner has blocked can no longer be reopened by mistake.
+
 ## 1.1.0 (Dec 2026)
 
+- **The tachograph (F8)**: a digital tachograph drawn as a real device, with a display, buttons, a driver card slot and a printer. It replaces the tablet. Click your driver card and it slides into the slot, the device runs its self test and reads the card
+- **The EU driving time rules** (561/2006): 4 h 30 then a 45 minute break (or 15 + 30), 9 hours a day (10 twice a week), daily and weekly rest, 56 hours a week and 90 in two weeks. The display shows what is left and warns 15 minutes before each limit. See [tachograph.md](tachograph.md)
+- **Real buttons**: back, up, down and OK, three buttons for work, availability and rest, and an eject button that asks if you want the daily report. The printer rolls the ticket out under the device; click it to tear it off and keep it as a text file
+- **An alarm when you drive without a card**: after 5 seconds it beeps, and the beeps stop the moment the truck is stopped (or the card goes in). A switch in the settings
+- **Your record stays on the card** between sessions. Warnings on screen, a chime, fines written on the card, a demanded rest and parked-means-rest are each their own switch
+- **The HUD layout editor** can now move and hide the pre trip prompt, the walk messages and the on foot checklist too
+- **Fixed**: the HUD no longer shows over the game's pause menu
+- **Removed**: the tablet and its apps. The same information is in the TCD window
 - **Walk mode that works**: with the handbrake on, press F9 and the seatbelt comes off, the screen fades to black with a loading bar while the world loads around the truck, and you stand beside the driver's door at eye height. You see the whole truck, outside and in, and the world around it. F9 again fades out, puts you back in the cab and fastens the seatbelt
 - **The keys**: WASD walks, the mouse looks, Shift sprints, Ctrl crouches and Space jumps. These keys are hidden from the game while you walk, so they can no longer steer the truck or set the handbrake
 - **The seatbelt**: a message at the top of the screen and a click of the buckle (made in code, no sound files) when it comes off and when it goes on. When F9 does nothing, a message says why: the handbrake is off, walk mode is off, or the game is not ready yet
