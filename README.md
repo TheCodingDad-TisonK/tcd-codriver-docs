@@ -1,41 +1,45 @@
 # TCD Co-Driver: documentation
 
-TCD Co-Driver is a co-driver plugin for **Euro Truck Simulator 2** and **American Truck Simulator** on Windows. It draws a heads-up display inside the game, guides the trip with a live assistant, scores your driving with a coach, and keeps a logbook with a route map of every delivery.
+TCD Co-Driver is a plugin for **Euro Truck Simulator 2** and **American Truck Simulator** on Windows. It adds a clean HUD, a driving coach and a logbook with a route map for every trip. You can also walk round your truck and inspect it for real.
 
-Official website: https://thecodingdad-tisonk.github.io/tcd-codriver/
+Website: https://thecodingdad-tisonk.github.io/tcd-codriver/
 
-This repository contains **documentation only**: guides, changelog and the legal pages. It does not contain the plugin source, the license server, keys, or any account data. The plugin and its license service are distributed through the website above.
+This repository only holds the guides, the changelog and the legal pages. The plugin and the license service are not in here, and neither is any account data.
 
-## How the three pieces fit together
+## Where to start
 
-| Piece | Address | Purpose |
-|---|---|---|
-| **Landing page** | https://thecodingdad-tisonk.github.io/tcd-codriver/ | The public front door: what the plugin is, features, price and legal pages. Static and always online. |
-| **License site** | https://unhistorical-subglobular-marhta.ngrok-free.dev | The running server: accounts, keys, email, license checks and payments. |
-| **These docs** | https://github.com/TheCodingDad-TisonK/tcd-codriver-docs | Guides, FAQ and changelog. No source code and no secrets. |
+New here? Read these two first.
 
-People start at the landing page and click through to the license site to get a key. The plugin checks licenses with that server, and these docs explain how to use everything.
+- [Installation](docs/installation.md): get it running in about two minutes
+- [Features](docs/features.md): what you get once it is running
 
-## Start here
+## The guides
 
-- [Installation](docs/installation.md): install the plugin and activate your key
-- [Features](docs/features.md): what the HUD, trip assistant, dashboard, coach, Insights, Profile, Coaches DLC support and logbook show
-- [Real checks and the garage](docs/checks.md): walk round the truck and trailer, press I at each place, always seal the rear, and hand your records in at your garage
-- [Walk around your truck](docs/walk.md): F9, the keys, the seatbelt and what to do when it does nothing
-- [The tachograph](docs/tachograph.md): F8, the driver card, the EU driving time rules and the printer
-- [Licensing and payments](docs/licensing.md): trial, subscription, PayPal and offline use
-- [FAQ](docs/faq.md): common questions and problems
-- [Changelog](docs/changelog.md): what changed in 1.3.0
-- [Legal](legal/): terms of service, privacy policy and legal notice
+- [Keys and settings](docs/keys-and-settings.md): every key, and every option in `settings.ini`
+- [Walk around your truck](docs/walk.md): F9, the keys, and what to do when it does nothing
+- [Real checks and the garage](docs/checks.md): inspect the truck on foot, seal the rear, hand in your records
+- [The tachograph](docs/tachograph.md): F8, the driver card, the EU rules and the printer
+- [Licensing and payments](docs/licensing.md): the trial, the subscription and offline use
+- [FAQ](docs/faq.md): quick answers and fixes
+- [Changelog](docs/changelog.md): what changed in each version (latest: 1.3.0)
+- [Legal](legal/): terms, privacy policy and legal notice
 
-## Support
+## How the pieces fit
 
-Use the contact form on the website. If something does not work, include the end of the game log:
+| Piece | What it is |
+|---|---|
+| [The website](https://thecodingdad-tisonk.github.io/tcd-codriver/) | The public front page: what it is, screenshots, pricing and the legal pages. It is always online. |
+| The license site | Where you make an account, get your key and download the plugin. It runs from a home PC, so it can be offline now and then. |
+| These docs | The guides you are reading. |
+
+## Getting help
+
+Use the contact form on the website. If something does not work, include the end of the game log from right after the problem:
 
 ```
 Documents\tcd_core\ets2\tcd_core.log
 ```
 
-(or `...\ats\tcd_core.log` for American Truck Simulator).
+For American Truck Simulator, use the `ats` folder instead of `ets2`. Please do not post your key or your email address in a public issue.
 
-TCD Co-Driver is an independent product. It is not made, endorsed or supported by SCS Software. Euro Truck Simulator 2 and American Truck Simulator are trademarks of SCS Software.
+TCD Co-Driver is independent. It is not made, endorsed or supported by SCS Software. Euro Truck Simulator 2 and American Truck Simulator are trademarks of SCS Software.
