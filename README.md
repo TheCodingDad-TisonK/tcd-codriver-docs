@@ -20,11 +20,12 @@ People start at the landing page and click through to the license site to get a 
 
 - [Installation](docs/installation.md): install the plugin and activate your key
 - [Features](docs/features.md): what the HUD, trip assistant, dashboard, coach, Insights, Profile, Coaches DLC support and logbook show
+- [Real checks and the garage](docs/checks.md): walk round the truck and trailer, press I at each place, always seal the rear, and hand your records in at your garage
 - [Walk around your truck](docs/walk.md): F9, the keys, the seatbelt and what to do when it does nothing
 - [The tachograph](docs/tachograph.md): F8, the driver card, the EU driving time rules and the printer
 - [Licensing and payments](docs/licensing.md): trial, subscription, PayPal and offline use
 - [FAQ](docs/faq.md): common questions and problems
-- [Changelog](docs/changelog.md): what changed in 1.2.0
+- [Changelog](docs/changelog.md): what changed in 1.3.0
 - [Legal](legal/): terms of service, privacy policy and legal notice
 
 ## Support

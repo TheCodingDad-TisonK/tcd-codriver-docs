@@ -2,6 +2,22 @@
 
 > **Where things live:** the public overview and prices are on the [landing page](https://thecodingdad-tisonk.github.io/tcd-codriver/), accounts and keys are on the license site linked there, and these guides are in [this repo](https://github.com/TheCodingDad-TisonK/tcd-codriver-docs).
 
+## 1.3.0 (Dec 2026)
+
+- **New**: the outside pre trip checks are real. Park, put the handbrake on, press F9 and walk round the truck and the trailer. Stand at a place and press I when it is fine, or O when something is wrong. There is a place at every tyre (each axle, both sides, truck and trailer), the front lights, the hood (you have to look at it to check the engine), the fuel caps, the coupling, the air hoses, the landing legs, both sides of the load, the rear lights, the seal and the back of the trailer
+- **New**: those checks can no longer be ticked from the list in the window or with F5, and a reading from the game never ticks them. "Reopen" puts one back to open. Checks you do from the seat (papers, mirrors, warning lights, engine start, seat belt, brakes, fuel, tachograph) work as before. With TM Real Walk installed the checklist works as it did in 1.2.0
+- **New**: a final check that is always done: the rear of the trailer must be closed and sealed. It is added the moment you take a job, cannot be skipped, and stays on the HUD until you have pressed I at the back of the trailer. A truck without a trailer has the same check at its own back
+- **New**: a coach has a checklist of its own: the engine bay at the back, the passenger door, the saloon, the fire extinguisher and first aid kit, three luggage bays, the emergency roof hatch and rear window and the wheelchair ramp. No trailer, no coupling and no delivery papers
+- **New**: hand your tachograph records in at your garage. Press F3 where your garage is to mark it. The printouts you keep, the trips you finish and your infringements are added to a pile; walk up to the spot and press I to hand it all in and get a receipt as a text file. A handover is due 28 game days after the records started to pile up and overdue after 35. The state is kept in garage.tsv next to your settings
+- **New**: with no job there is no HUD. The main panel, the coach hint and the trip assistant are only drawn while you have a delivery or a coach job (the layout editor still shows everything). Switch "Only show the HUD with a job" off in Settings, or set jobhudonly=0 in settings.ini, to get the old speedometer back
+- **New**: scorestyle in settings.ini (0 arcade, 1 normal, 2 strict) sets how hard the coach judges a trip. 1 is the scoring of every earlier version
+- **New**: the trip assistant blends the speed of the last few minutes into its estimate, so it reacts after a traffic jam
+- **New**: every finished job also writes its raw numbers and scores as one line to calibration.tsv, for tuning the coach thresholds against real drives. The logbook and its CSV export remember which truck drove each job
+- **New**: Logbook: filter the list by year and by truck, export the logbook as JSON as well as CSV, statistics by year and by truck, set any trip against any other trip (Compare, "One other trip"), and save the trip card as a PNG picture (1200 x 630) in Documents\TCD Co-Driver
+- **New**: the Coach page has a card "Why this score" that lists what cost points, biggest first, and each badge shows how rare it is
+- **Changed**: the delivery papers check belongs to the truck list only, and the coach list gained the fire extinguisher check
+- **Not yet played in the real game**: the inspection places, the hood look test and the garage handover were tested with simulated trucks, trailers and drives. The places are worked out from the real wheels and the coupling of your vehicles; the hood, the doors and the seal are estimates
+
 ## 1.2.0 (Dec 2026)
 
 - **Fixed**: a customer could be locked out when the license server answered badly (for example an error page while the server tunnel was down, or a rate limit). A working license now keeps working until the server clearly says the key is turned off or expired

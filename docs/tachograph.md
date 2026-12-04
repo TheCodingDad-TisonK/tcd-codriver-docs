@@ -44,6 +44,10 @@ Only rest counts as a break. Work and availability do not. The device warns 15 m
 
 Print the daily report or your infringements from the menu. The ticket rolls out under the device. Click it to tear it off and keep it as a text file in `Documents\TCD Co-Driver\Tachograph`.
 
+## Handing your printouts in at your garage
+
+A printout you tear off and keep is added to the records waiting to be handed in at your own garage, together with your trips and infringements. Mark the garage with `F3`, then walk up to it and press `I`. See [Real checks and the garage](checks.md#garage).
+
 ## Consequences are switches
 
 Each one is its own switch, in the device's Settings menu and in the TCD window (Settings):

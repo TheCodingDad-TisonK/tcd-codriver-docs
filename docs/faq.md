@@ -10,9 +10,21 @@ The [landing page](https://thecodingdad-tisonk.github.io/tcd-codriver/) is the p
 
 Yes. During a coach job the Dashboard shows passenger satisfaction with a chart of how it developed, which stop you are on, the timetable with planned and actual times and delays, a punctuality score, boarding and alighting counts and the expected income. The HUD shows the next stop, the passengers' rating and your on-time score instead of the speedometer. When the job ends it is saved in the Logbook as a Coach tour or a Bus line, with the rating, punctuality and passengers. These coach job features are new in 0.3.0 and are being tuned. If you load a save that was already mid-job, the game may not send the full stop details; in that case the plugin still detects the coach job from live telemetry and shows satisfaction. Starting a coach job after launching ETS2 gives the full details.
 
-## Why is there no speedometer on the HUD during a job?
+## Why is there no speedometer on the HUD?
 
-The truck and the coach already have a speedometer and turn signals in the cab. While you are on a delivery or a coach job the HUD shows what the cab does not: where you are going, the deadline or the timetable, how the cargo or the passengers are doing, and the fuel. The speed and the limit sign appear only when you are over the limit. With no job you get the classic speedometer HUD. You can switch each job HUD off in Settings.
+The truck and the coach already have a speedometer and turn signals in the cab. While you are on a delivery or a coach job the HUD shows what the cab does not: where you are going, the deadline or the timetable, how the cargo or the passengers are doing, and the fuel. The speed and the limit sign appear only when you are over the limit. **With no job there is no HUD at all** (since 1.3.0). To get the old speedometer back, switch off "Only show the HUD with a job" in Settings, or set `jobhudonly=0` in `settings.ini`. You can switch each job HUD off in Settings too.
+
+## What are the real pre trip checks (I and O)?
+
+Since 1.3.0 the outside checks are done in the world, not ticked from a list. With the handbrake on, press F9, walk to a place on the truck or trailer and press `I` when it is fine or `O` when something is wrong. See [Real checks and the garage](checks.md).
+
+## What is the final check?
+
+The rear of the trailer must always be closed and sealed before you drive off. The check is added as soon as you take a job and stays on the HUD until you have pressed `I` at the back of the trailer. It cannot be skipped.
+
+## How do I hand my tachograph records in?
+
+Press `F3` at your garage to mark it. Printouts you keep, trips and infringements pile up; walk up to the spot and press `I` to hand them in and get a receipt. See [the garage](checks.md#garage).
 
 ## Do I need to install another plugin first?
 
@@ -40,7 +52,7 @@ No. The game does not let a plugin do either. Fines are written on the driver ca
 
 ## Which keys does the plugin use?
 
-`Delete` opens and closes the TCD Co-Driver window and gives you the mouse. `F7` shows or hides the HUD. `F8` shows or hides the tachograph and `F9` gets you out of the truck and back in. tcd-core's own menu is hidden, so to change either key close the game and edit `Documents\tcd_core\keybinds\tcd-codriver.json`.
+`Delete` opens and closes the TCD Co-Driver window and gives you the mouse. `F7` shows or hides the HUD. `F8` shows or hides the tachograph and `F9` gets you out of the truck and back in. On foot, `I` inspects the place you stand at (or hands in your records at your garage), `O` flags a problem there and `F3` marks your garage. tcd-core's own menu is hidden, so to change either key close the game and edit `Documents\tcd_core\keybinds\tcd-codriver.json`.
 
 ## The website shows a "You are about to visit" warning page
 

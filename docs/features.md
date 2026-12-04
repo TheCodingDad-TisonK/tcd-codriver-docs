@@ -29,7 +29,7 @@ Drawn inside the game window while you drive. The cab has its own speedometer an
 
 ### With no job
 
-The classic panel: big speed digits (red when clearly over the limit, amber when slightly over), the limit sign, the gear, the rpm bar with the economy zone marked, and the fuel in litres with the range. When you have a job and the delivery HUD is switched off, a route line under it shows the distance to go, the time left and whether you are on time.
+No HUD. Since 1.3.0, with no job (no delivery and no coach job) the main panel, the coach hint and the trip assistant are not drawn at all: there is no speedometer for no reason, because the cab has one. If you want the old classic panel back, switch off "Only show the HUD with a job" in Settings (`jobhudonly=0` in `settings.ini`). The classic panel is big speed digits (red when clearly over the limit, amber when slightly over), the limit sign, the gear, the rpm bar with the economy zone marked, and the fuel in litres with the range. When you have a job and the delivery HUD is switched off, a route line under it shows the distance to go, the time left and whether you are on time.
 
 Every part can be switched off in Settings, and each job HUD has its own checkbox there ("On a delivery, show the destination, deadline and cargo" and "On a coach job, show the next stop and passenger rating").
 
@@ -72,6 +72,10 @@ It appears on the HUD and as a card on the Dashboard.
 
 Park, put the handbrake on and press F9: the seatbelt comes off, the screen fades while the world loads and you stand beside the driver's door. Walk all the way around the truck with WASD and the mouse, then press F9 again to get back in. A message and a click of the buckle mark the seatbelt coming off and going on. The Walk page in the window shows what the walk is doing and has two switches, Walk mode and Seatbelt sounds. See [walk.md](walk.md).
 
+## Real checks and the garage (I, O, F3)
+
+The outside pre trip checks are done in the world: walk round the truck and the trailer after F9, press `I` at each tyre, at the hood, at the coupling and hoses, at the landing legs, at the doors and at the seal, and `O` where something is wrong. The rear of the trailer must always be closed and sealed (a final check that cannot be skipped), a coach has a checklist of its own, and you hand your tachograph printouts, trips and infringements in at your own garage (`F3` to mark it, `I` to hand in). See [Real checks and the garage](checks.md).
+
 ## The tachograph (F8)
 
 A digital tachograph drawn as a real device, with a display, four keys, three activity buttons, an eject button, a driver card slot and a printer. Click the card and it slides into the slot; the device keeps your driving, work, availability and rest under the EU driving time rules and warns before each limit. Print the daily report or your infringements and click the ticket to keep it as a text file. An alarm sounds when you drive without a card. It needs an active license. See [tachograph.md](tachograph.md).
@@ -106,6 +110,8 @@ After the job a summary card compares what it paid with what the game expected, 
 The coach job names come from what other developers saw the live game send, because SCS has not published them. The punctuality score and the coach hints are first estimates that will be tuned with real drives.
 
 ## Logbook
+
+New in 1.3.0: filter the list by freight or coach jobs, by year and by truck (the logbook remembers which truck drove each job); statistics by month, by year and by truck; Compare can set a trip against one other trip of your choice instead of your recent trips and your best; "Save as picture" saves the trip card as a PNG (1200 x 630); and Export JSON saves the logbook for other programs next to the spreadsheet export. The Coach page has a card "Why this score" that lists what cost points, biggest first.
 
 One line per delivery or coach job, stored locally in `%LOCALAPPDATA%\TcdCoDriver\logbook.tsv`.
 

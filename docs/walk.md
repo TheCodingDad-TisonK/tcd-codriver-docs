@@ -4,6 +4,10 @@ New in 1.1.0. Park the truck, press **F9**, and you step out next to it: you can
 
 It uses the game's own free camera, so what you see is the real game from eye height beside the truck: the whole truck, outside and in, and the world around it. Nothing is faked.
 
+## Inspecting on foot (1.3.0)
+
+While you walk, stand at a place on the truck or the trailer and press `I` to inspect it, or `O` to flag a problem. For the engine you have to look at the hood. At your own garage `I` hands in your tachograph records. See [Real checks and the garage](checks.md).
+
 ## How to use it
 
 1. **Park and put the handbrake on.** The walk only starts with the handbrake set. If it is off, a message at the top of the screen tells you.
