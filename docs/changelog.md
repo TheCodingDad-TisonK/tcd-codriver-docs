@@ -2,6 +2,15 @@
 
 > **Where things live:** the public overview and prices are on the [landing page](https://thecodingdad-tisonk.github.io/tcd-codriver/), accounts and keys are on the license site linked there, and these guides are in [this repo](https://github.com/TheCodingDad-TisonK/tcd-codriver-docs).
 
+## 1.4.0 (Dec 2026)
+
+- **Fixed**: several bugs in the plugin
+- **Cabin mode (partial)**: press Shift+O from the driver seat to move around the cabin, sit in the passenger seat, lie in the bunk and get back out. Rendering uses the free camera, so the view is not as good as the normal cab view yet
+- **Checks reduced**: the outside walkaround no longer has a stop at every tyre, the lights or the trailer hitch. The engine bay, both sides of the trailer, the seal and the final rear check are still there
+- **Fixed**: the tachograph no longer keeps the break bar full after a night's rest in the game
+- **Cleaned up**: old plugin code removed after the reverse engineering work
+- **Docs**: the readme, website and these guides were updated
+
 ## 1.3.0 (Dec 2026)
 
 **Real checks**

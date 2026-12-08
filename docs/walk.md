@@ -57,7 +57,7 @@ If there's no message at all, check whether TM Real Walk is installed. When it i
 - You walk on flat ground. There is **no collision yet**, so you can walk through the truck and the trailer.
 - The game shows its own small "far" camera preview in the top right corner while you walk. It belongs to the free camera and goes away when you get back in.
 - The walk is made for **Euro Truck Simulator 2 version 1.62**. After a game update it stays off rather than guess, and everything else keeps working. If you think an update broke it, switch it off on the Walk page and tell us which game version you run.
-- The passenger seat and the bunk aren't available yet.
+- Since 1.4.0 the passenger seat and bunk can be used in cabin mode: press Shift+O from the driver seat, then O to cycle stand, sit and bunk. Rendering in cabin mode uses the free camera and is not as good as the normal cab view yet.
 
 ## How it works, for the curious
 

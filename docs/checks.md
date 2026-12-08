@@ -13,7 +13,7 @@ A checklist starts with every job. To do the outside checks:
 3. Look at a marker. When you are close enough it lights up and shows what to do.
 4. Press **I** if it is fine, or **O** if something is wrong.
 
-The HUD tells you which place is next and how far away it is. The Checks page in the window ticks each item as you finish its places. A tyre item is done when every tyre place is done, and one problem flags the whole item.
+The HUD tells you which place is next and how far away it is. The Checks page in the window ticks each item as you finish its places.
 
 For the engine you have to look at the hood from the front.
 
@@ -27,18 +27,13 @@ If you use **TM Real Walk**, it does the walking, and the checklist works the wa
 
 **On a truck:**
 
-- every tyre: each axle, both sides, truck and trailer
-- the front and rear lights
 - the hood, for the engine
 - the fuel and AdBlue caps
-- the coupling, and the air hoses and cables
-- the landing legs
 - both sides of the load
 - the seal and the rear doors
 
 **On a coach**, which has a list of its own:
 
-- every tyre and the lights
 - the engine bay at the back
 - the passenger door, and the saloon (look in through the door)
 - the fire extinguisher and first aid kit
@@ -46,7 +41,7 @@ If you use **TM Real Walk**, it does the walking, and the checklist works the wa
 - the emergency roof hatch and rear window
 - the wheelchair ramp
 
-A coach has no trailer, no coupling and no delivery papers.
+A coach has no trailer and no delivery papers. Since 1.4.0 the tyre, light and hitch stops are gone; the essential checks stay.
 
 ## The final check: rear closed and sealed
 
