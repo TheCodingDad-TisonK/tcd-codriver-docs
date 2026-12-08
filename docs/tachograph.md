@@ -2,7 +2,7 @@
 
 Press **F8** to open a digital tachograph, drawn as a real device with a display, four keys, three activity buttons, an eject button, a driver card slot and a printer. The mouse is free while it is open and the driving keys still work. F8 closes it again.
 
-It follows the EU driving time rules and warns you before you break one. It needs an active license.
+It follows the EU driving time rules and warns you before you break one. It needs an active license. **Easy mode** in Settings turns the limits off: insert the card, drive, take it out and hand the printout in at your garage.
 
 ## The card
 
@@ -33,7 +33,9 @@ Driving is automatic when the truck moves. The three buttons on the right set **
 
 ## The rules
 
-The device uses the EU driving time rules (Regulation 561/2006):
+With **Easy mode** on, none of the limits below are checked: no warnings, fines or forced rest. The card still records what you do and the printer still produces a daily report. Switch Easy mode off in Settings to use the full rules again.
+
+With Easy mode off, the device uses the EU driving time rules (Regulation 561/2006):
 
 | Rule | Limit |
 |---|---|

@@ -5,6 +5,7 @@
 ## 1.4.0 (Dec 2026)
 
 - **Fixed**: several bugs in the plugin
+- **New**: tachograph **Easy mode** toggle in the device menu and Settings. No break or rest rules: insert the card, drive, take it out and hand in the printout
 - **Cabin mode (partial)**: press Shift+O from the driver seat to move around the cabin, sit in the passenger seat, lie in the bunk and get back out. Rendering uses the free camera, so the view is not as good as the normal cab view yet
 - **Checks reduced**: the outside walkaround no longer has a stop at every tyre, the lights or the trailer hitch. The engine bay, both sides of the trailer, the seal and the final rear check are still there
 - **Fixed**: the tachograph no longer keeps the break bar full after a night's rest in the game
