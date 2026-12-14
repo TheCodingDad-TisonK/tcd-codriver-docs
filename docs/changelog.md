@@ -2,6 +2,12 @@
 
 > **Where things live:** the public overview and prices are on the [landing page](https://tcdcodriver.cc/), accounts and keys are on the license site linked there, and these guides are in [this repo](https://github.com/TheCodingDad-TisonK/tcd-codriver-docs).
 
+## 1.4.1 (Dec 2026)
+
+- **New home**: the website and license site moved to the custom domain **tcdcodriver.cc** — the plugin now checks in at `license.tcdcodriver.cc`. If you have the old address bookmarked, use the new one.
+- **Support email**: **support@tcdcodriver.cc** reaches us directly.
+- **Fixed**: various small robustness fixes in the license client and installer
+
 ## 1.4.0 (Dec 2026)
 
 - **Fixed**: several bugs in the plugin
