@@ -11,8 +11,8 @@ Yes. Choose **Yes** once. Without it, plugins can't read the game's data.
 **Windows says "Windows protected your PC".**
 The plugin isn't signed yet, so Windows doesn't know the publisher. If you downloaded the zip from your account page, choose **More info**, then **Run anyway**. You can check the file against the SHA-256 on your account page.
 
-**The license site shows a "You are about to visit" page.**
-The site runs through a free ngrok tunnel, which shows that notice once per browser every 7 days. Click **Visit Site**. The plugin's own license checks aren't affected.
+**I got a "You are about to visit" page from an old link.**
+That came from the free tunnel the site used to run through. The license site now has its own address — https://license.tcdcodriver.cc — so bookmark that one. The plugin's own license checks aren't affected either way.
 
 **The window opens but the mouse doesn't work.**
 Press `Delete` again. The window gives you the mouse while it is open, and the game's own keys don't work until you close it.

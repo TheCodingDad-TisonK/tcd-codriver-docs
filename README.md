@@ -2,7 +2,7 @@
 
 TCD Co-Driver is a plugin for **Euro Truck Simulator 2** and **American Truck Simulator** on Windows. It adds a clean HUD, a driving coach and a logbook with a route map for every trip. You can also walk round your truck and inspect it for real.
 
-Website: https://thecodingdad-tisonk.github.io/tcd-codriver/
+Website: https://tcdcodriver.cc/
 
 This repository only holds the guides, the changelog and the legal pages. The plugin and the license service are not in here, and neither is any account data.
 
@@ -28,7 +28,7 @@ New here? Read these two first.
 
 | Piece | What it is |
 |---|---|
-| [The website](https://thecodingdad-tisonk.github.io/tcd-codriver/) | The public front page: what it is, screenshots, pricing and the legal pages. It is always online. |
+| [The website](https://tcdcodriver.cc/) | The public front page: what it is, screenshots, pricing and the legal pages. It is always online. |
 | The license site | Where you make an account, get your key and download the plugin. It runs from a home PC, so it can be offline now and then. |
 | These docs | The guides you are reading. |
 

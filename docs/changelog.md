@@ -1,6 +1,6 @@
 # Changelog
 
-> **Where things live:** the public overview and prices are on the [landing page](https://thecodingdad-tisonk.github.io/tcd-codriver/), accounts and keys are on the license site linked there, and these guides are in [this repo](https://github.com/TheCodingDad-TisonK/tcd-codriver-docs).
+> **Where things live:** the public overview and prices are on the [landing page](https://tcdcodriver.cc/), accounts and keys are on the license site linked there, and these guides are in [this repo](https://github.com/TheCodingDad-TisonK/tcd-codriver-docs).
 
 ## 1.4.0 (Dec 2026)
 
