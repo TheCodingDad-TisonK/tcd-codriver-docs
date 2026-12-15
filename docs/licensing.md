@@ -2,19 +2,19 @@
 
 ## The trial
 
-Make an account on the website and confirm your email. You get one free **14 day trial key**.
+Make an account on the website and confirm your email. You get one free **7-day trial key**.
 
-The 14 days start the first time you use the key in the plugin, not when you sign up. A trial key works on one computer, and you have 60 days to activate it.
+The 7 days start the first time you use the key in the plugin, not when you sign up. A trial key works on one computer, and you have 60 days to activate it.
 
-## The subscription
+## The full key
 
-After the trial it costs **$3 a month**. Payment is done by hand through PayPal:
+After the trial the full key costs **$6 once**. Payment is done by hand through PayPal:
 
-1. Pay $3 to the PayPal.me link on your account page.
+1. Pay $6 to the PayPal.me link on your account page.
 2. Press **"I have paid"** on the account page and enter the PayPal transaction ID.
-3. Once the payment is checked in PayPal, your key is extended by 30 days and you get an email. This usually takes a day or two.
+3. Once the payment is checked in PayPal, your key becomes lifetime and you get an email. This usually takes a day or two.
 
-Nothing renews by itself and nothing is charged automatically. If you stop paying, the key simply expires.
+There is no subscription and nothing charges automatically. You pay once, or you stay on the trial until it ends.
 
 Each key works on one computer. If you get a new one, contact us and we will move the key.
 
